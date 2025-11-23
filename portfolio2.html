@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vikash Yadav Portfolio</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="portfolio2.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">Vikash Yadav</div>
+      <ul class="navlist">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shopping-products">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="btn">
+        <button class="actionbtn">Login</button>
+        <button class="actionbtn">Signup</button>
+        <i id="bar" class="fa-solid fa-bars" onclick="openSidebar()"></i>
+      </div>
+
+      <div class="hamburger" onclick="openSidebar()">&#9776;</div>
+
+</nav>
+   
+
+    <div class="side-navbar" id="sideNavbar">
+      <i class="fa-solid fa-x" onclick="closeSidebar()"></i>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+        <li><button>Login</button></li>
+        <li><button>Signup</button></li>
+      </ul>
+    </div>
+
+    <!-- Landing Page -->
+    <section class="landingpage" id="home">
+      <div class="overlay"></div>
+      <div class="landing-content">
+        <div class="text-section">
+          <h1>Hello, I'm <span class="highlight">Vikash Yadav</span></h1>
+          <p>
+            I’m a full-stack web developer passionate about building clean,
+            fast, and responsive websites. I enjoy solving real-world problems
+            with code.
+          </p>
+          <button class="cta-button">View Resume</button>
+          <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+          </div>
+        </div>
+        <div class="image-section">
+          <img
+            class="profile"
+            src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_640.jpg"
+            alt="Vikash Yadav"
+          />
+        </div>
+      </div>
+    </section>
+
+     <section class="about-section">
+    <div class="about-content">
+      <h2>About Me</h2>
+      <p>
+        I'm <b>Vikash Yadav</b>, a passionate and dedicated full-stack web developer with a solid foundation in 
+        <b>HTML</b>, <b>CSS</b>, <b>JavaScript</b>, <b>Python</b>, and <b>Java</b>. 
+        I enjoy building responsive, user-friendly websites and applications that solve real-world problems. 
+        Currently pursuing my <b>BSc in IT</b> and advanced training in full-stack development, I'm constantly learning 
+        and improving to stay up-to-date with the latest technologies. Whether it's front-end design or back-end logic, 
+        I strive to create clean, efficient, and impactful solutions.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://cdn.pixabay.com/photo/2023/04/20/10/19/coding-7939372_640.jpg" alt="Coder Image">
+    </div>
+  </section> 
+
+
+    </section>
+
+    <!-- Cards Section -->
+    <main class="card-section" id="about">
+      <h2>Skills</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>👨‍💻 Developer</h3>
+          <p>
+            Proficient in HTML, CSS, JavaScript,React, Java
+            web development experience.
+          </p>
+        </div>
+        <div class="card">
+          <h3>🎓 Education</h3>
+          <p>
+            BSc in IT, currently pursuing advanced Java and full-stack web
+            development training.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>🚀 Projects</h3>
+          <p>
+            Built interactive portfolio, API apps & animated layouts for
+            learning.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Knowledge</h3>
+          <p>
+            Strong understanding of frontend & backend concepts, responsive
+            design, and basic database handling.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Topics Section -->
+   <section id="cards">
+  <h2>HTML & CSS Topics</h2>
+  <div class="modern-cards">
+    <div class="modern-card">
+      <div class="card-header">
+        <h3>HTML Basics</h3>
+      </div>
+      <p>Master the foundation of web development: tags, attributes, headings, paragraphs, links, and lists.</p>
+      <img src="https://miro.medium.com/1*HmoJ1MfX-tOrP0q0neLydg.png" alt="HTML Basics">
+    </div>
+
+    <div class="modern-card">
+      <div class="card-header">
+        <h3>CSS Styling</h3>
+      </div>
+      <p>Understand colors, fonts, spacing, borders, and background styling to make websites beautiful.</p>
+      <img src="https://www.theedigital.com/wp-content/uploads/2006/05/featured.png" alt="CSS Styling">
+    </div>
+
+    <div class="modern-card">
+      <div class="card-header">
+        <h3>Box Model</h3>
+      </div>
+      <p>Learn how content, padding, borders, and margins interact to create structured layouts.</p>
+      <img src="https://cdn.educba.com/academy/wp-content/uploads/2020/03/css-box-model.jpg" alt="Box Model">
+    </div>
+
+    <div class="modern-card">
+      <div class="card-header">
+        <h3>Flexbox Layout</h3>
+      </div>
+      <p>Arrange items in rows or columns with flexible and dynamic layouts using Flexbox.</p>
+      <img src="https://files.virgool.io/upload/users/1183847/posts/zbh3v5mmt84q/vnxyhdvwfuwi.webp" alt="Flexbox Layout">
+    </div>
+
+    <div class="modern-card">
+      <div class="card-header">
+        <h3>Media Queries</h3>
+      </div>
+      <p>Create responsive designs that adapt beautifully to all screen sizes.</p>
+      <img src="https://www.elegantthemes.com/blog/wp-content/uploads/2025/03/Responsive-Design-with-CSS-Media-Queries.jpg" alt="Media Queries">
+    </div>
+  </div>
+</section>
+
+
+    <!-- JSON Cards Section -->
+    <section id="shopping-products">
+      <h2>Web Development Skills</h2>
+      <div id="product-container"></div>
+      <button id="btn"></button>
+    </section>
+
+
+  <section class="projects">
+  <h1>Projects</h1>
+
+  <div class="project-container">
+
+    <div class="project-card">
+      <img src="https://res.cloudinary.com/dz209s6jk/image/upload/v1710344606/Admin/gif0lmhrt4fiwaqxudfc.jpg" alt="">
+      <h2>API Integration</h2>
+      <p>The modern and preferred way to make network requests in the browser.</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240207113731/Portfolio-Website-Project-Banner.webp" alt="">
+      <h2>Portfolio Website</h2>
+      <p>A personal portfolio demonstrating responsive UI and animations.</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://raw.githubusercontent.com/codedex-io/projects/main/projects/create-a-to-do-list-app-with-html-css-js/finished-todo-list.png" alt="">
+      <h2>Todo App</h2>
+      <p>Full CRUD app with local storage and simple state management.</p>
+    </div>
+     
+   </section>
+
+   <!-- hobbies section -->
+
+  <section class="hobbies">
+  <h2>My Hobbies</h2>
+
+  <div class="hobby-box">
+    <div class="hobby">📸 Photography</div>
+    <div class="hobby">🎵 Music</div>
+    <div class="hobby">💻 Coding</div>
+    <div class="hobby">⚽ Sports</div>
+    <div class="hobby">✈️ Travelling</div>
+   <div class="hobby">📚 Reading Books</div>
+  </div>
+</section>
+
+    <!-- Contact Form -->
+    <section class="contact-form" id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2025 Vikash Yadav. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a> | <a href="#">Terms</a> |
+        <a href="#">GitHub</a>
+      </div>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </footer>
+
+    <script>
+      function openSidebar() {
+        document.getElementById("sideNavbar").style.left = "0";
+      }
+      function closeSidebar() {
+        document.getElementById("sideNavbar").style.left = "-250px";
+      }
+    </script>
+
+    <script src="fetch.js"></script>
+  </body>
+</html>

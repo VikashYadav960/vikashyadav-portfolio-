@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+nav{
+    width: 100%;
+    padding: 15px 40px;
+    background: #111;
+    color: wheat;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    /* top: 0;
+    left: 0;
+    z-index: 1000; */
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.navlist{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+ .navlist li{
+  list-style: none;
+
+
+
+
+}
+.landing{
+
+    height: 100vh;
+    background: url("https://cdn.pixabay.com/photo/2022/06/03/09/26/server-7239721_1280.jpg")no-repeat center center;
+    
+   
+  
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: aliceblue;
+    padding: 0 20px;
+}
+
+.landing h1{
+
+    font-size: 4.5rem;
+    margin-bottom: 10px;
+
+}
+.landing p{
+
+}
+.btn{
+    margin: 20px;
+}
+.btn button{
+
+    background: #ffb703;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid grey;
+    font-weight: bold;
+    font-size: 1rem;
+
+}
+
+ .skills {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 20px;
+    font-family: sans-serif;
+  }
+
+  .skills h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+
+  .skills ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .skills li {
+    background: #f7f7f7;
+    margin: 12px 0;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 17px;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 1px solid #ddd;
+  }
+
+  /* 🔥 Hover Effect */
+  .skills li:hover {
+    background: #fff;
+    transform: translateY(-4px);
+    border-color: #000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    cursor: pointer;
+  }
+  .hobbies {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f7f7f7;
+  }
+
+  .hobbies h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .hobby-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    max-width: 800px;
+    margin: auto;
+  }
+
+  .hobby {
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 18px;
+    background: #fff;
+    transition: 0.3s ease;
+    cursor: pointer;
+  }
+
+  .hobby:hover {
+    background: #000;
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .hobbies2 {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .hobbies2 h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+  }
+
+  .hobby-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .hobby-card {
+    width: 150px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #ddd;
+    transition: 0.3s ease;
+    cursor: pointer;
+  }
+
+  .hobby-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    background: black;
+    color: white;
+  }
+
+  .hobby-card .icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  #learning-topics {
+  padding: 70px 20px;
+  background: linear-gradient(to right, #fefefe, #f0f0f0);
+  text-align: center;
+}
+
+#learning-topics h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #333;
+  font-family: 'Verdana', sans-serif;
+}
+
+.learning-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.learning-card {
+  background: #fff;
+  width: 260px;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.learning-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.learning-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #c48e19;
+}
+
+.learning-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.learning-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+
+#about-portfolio {
+  padding: 80px 20px;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+}
+
+.about-portfolio-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1 1 500px;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #c48e19;
+  text-decoration: underline 3px #c48e19;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.about-text ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.about-text ul li {
+  font-size: 1rem;
+  margin: 10px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.about-text ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #c48e19;
+  font-weight: bold;
+}
+
+.about-text .cta-button {
+  padding: 10px 25px;
+  background-color: #c48e19;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-text .cta-button:hover {
+  background-color: #e67e22;
+  transform: scale(1.05);
+}
+
+.about-image {
+  flex: 1 1 400px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.diagonal-portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.project-box {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+  background: #fdfdfd;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  clip-path: polygon(0 0, 100% 10%, 100% 90%, 0% 100%);
+}
+
+.project-box.reverse {
+  flex-direction: row-reverse;
+  clip-path: polygon(0 10%, 100% 0%, 100% 100%, 0 90%);
+}
+
+.project-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.project-image img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.project-box:hover .project-image img {
+  transform: scale(1.05);
+}
+
+.project-text h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  position: relative;
+}
+
+.project-text h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 50px;
+  height: 4px;
+  background-color: #e67e22;
+  transition: width 0.3s ease;
+}
+
+.project-text h3:hover::after {
+  width: 100%;
+}
+
+.project-text p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.project-text span {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+
+/* Responsive */
+@media (max-width: 800px) {
+  .learning-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .learning-card {
+    width: 90%;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-portfolio-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .about-text p,
+  .about-text ul li {
+    text-align: center;
+  }
+}
+
+
+    </style>
+</head>
+<body>
+    <nav>
+      <div class="logo">vikash</div>
+      <ul class="navlist">
+        <li>Home</li>
+        <li>about</li>
+        <li>contact</li>
+        <li>service</li>
+      </ul>
+      <div class="btn1">
+       <button>login</button>
+       <button>signup</button>       
+
+      </div>
+      
+        </nav>
+    <section class="landing">
+        <h1>Welcome to my website</h1>
+        <p>I am a wen developer- building clean & modern websites</p>
+        <div class="btn">
+            <button>  view my projects</button>
+          
+        </div>
+
+    </section>
+
+
+
+    <section id="about-portfolio">
+  <div class="about-portfolio-container">
+    <div class="about-text">
+      <h2>About My Portfolio</h2>
+      <p>
+        Welcome to my portfolio! I am <strong>Vikash Yadav</strong>, a passionate 
+        <em>frontend web developer</em> with a flair for creating clean, modern, 
+        and responsive websites. This portfolio showcases my skills, projects, 
+        and the technologies I work with. 
+      </p>
+      <ul>
+        <li>📌 Experienced in HTML, CSS, JavaScript, and React</li>
+        <li>📌 Strong understanding of responsive design and UX principles</li>
+        <li>📌 Projects include interactive websites, apps, and learning exercises</li>
+      </ul>
+      <p>
+        My goal is to build websites that are not only visually appealing but also 
+        functional, accessible, and user-friendly. I constantly learn new technologies 
+        to improve my skills and deliver better solutions.
+      </p>
+      <button class="cta-button">Download Resume</button>
+    </div>
+    <div class="about-image">
+      <img src="https://cdn.pixabay.com/photo/2023/04/20/10/19/coding-7939372_640.jpg" alt="Portfolio Image">
+    </div>
+  </div>
+</section>
+
+
+<section class="skills">
+  <h2>My Skills</h2>
+
+  <ul>
+    <li>HTML – Basic to Intermediate</li>
+    <li>CSS – Layout, Flexbox, Responsive</li>
+    <li>JavaScript – Learning Phase</li>
+    <li>Java – Currently Studying</li>
+    <li>Git & GitHub – Basic Commands</li>
+  </ul>
+  </section>
+
+  <section class="diagonal-portfolio">
+  <div class="project-box">
+    <div class="project-image">
+      <img src="https://cdn.pixabay.com/photo/2023/04/20/10/19/coding-7939372_640.jpg" alt="Project Image">
+    </div>
+    <div class="project-text">
+      <h3>Portfolio Website</h3>
+      <p>
+        This is a clean, responsive portfolio website built with HTML, CSS, and JavaScript. 
+        It demonstrates interactive layouts, hover animations, and project showcase.
+      </p>
+      <span>Technologies: HTML | CSS | JS</span>
+    </div>
+  </div>
+
+  <div class="project-box reverse">
+    <div class="project-image">
+      <img src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_640.jpg" alt="Project Image">
+    </div>
+    <div class="project-text">
+      <h3>Todo App</h3>
+      <p>
+        A full CRUD todo application using JavaScript and localStorage, 
+        demonstrating dynamic DOM manipulation and state management.
+      </p>
+      <span>Technologies: HTML | CSS | JS</span>
+    </div>
+  </div>
+</section>
+
+
+  <section class="hobbies">
+  <h2>My Hobbies</h2>
+
+  <div class="hobby-box">
+    <div class="hobby">📸 Photography</div>
+    <div class="hobby">🎵 Music</div>
+    <div class="hobby">💻 Coding</div>
+    <div class="hobby">⚽ Sports</div>
+    <div class="hobby">✈️ Travelling</div>
+  </div>
+</section>
+
+<section class="hobbies2">
+  <h2>My Hobbies</h2>
+
+  <div class="hobby-list">
+
+    <div class="hobby-card">
+      <div class="icon">📚</div>
+      <p>Reading Books</p>
+    </div>
+
+    <div class="hobby-card">
+      <div class="icon">🎮</div>
+      <p>Gaming</p>
+    </div>
+
+    <div class="hobby-card">
+      <div class="icon">🧑‍🍳</div>
+      <p>Cooking</p>
+    </div>
+
+    <div class="hobby-card">
+      <div class="icon">🚴‍♂️</div>
+      <p>Cycling</p>
+    </div>
+
+    <div class="hobby-card">
+      <div class="icon">🎨</div>
+      <p>Drawing</p>
+    </div>
+
+  </div>
+</section>
+<section id="learning-topics">
+  <h2>Frontend Learning Topics</h2>
+  <div class="learning-cards">
+    <div class="learning-card">
+      <img src="https://miro.medium.com/1*HmoJ1MfX-tOrP0q0neLydg.png" alt="HTML Basics">
+      <h3>HTML Basics</h3>
+      <p>Understand the foundation of web pages with tags, elements, and structure.</p>
+    </div>
+    <div class="learning-card">
+      <img src="https://www.theedigital.com/wp-content/uploads/2006/05/featured.png" alt="CSS Styling">
+      <h3>CSS Styling</h3>
+      <p>Learn colors, typography, spacing, and layout to make pages visually appealing.</p>
+    </div>
+    <div class="learning-card">
+      <img src="https://cdn.educba.com/academy/wp-content/uploads/2020/03/css-box-model.jpg" alt="Box Model">
+      <h3>Box Model</h3>
+      <p>Master content, padding, border, and margin to control element spacing and alignment.</p>
+    </div>
+    <div class="learning-card">
+      <img src="https://files.virgool.io/upload/users/1183847/posts/zbh3v5mmt84q/vnxyhdvwfuwi.webp" alt="Flexbox">
+      <h3>Flexbox Layout</h3>
+      <p>Arrange items easily in rows and columns with flexible boxes for responsive design.</p>
+    </div>
+    <div class="learning-card">
+      <img src="https://www.elegantthemes.com/blog/wp-content/uploads/2025/03/Responsive-Design-with-CSS-Media-Queries.jpg" alt="Media Queries">
+      <h3>Media Queries</h3>
+      <p>Make websites responsive for all screen sizes using media queries effectively.</p>
+    </div>
+  </div>
+</section>
+
+
+    
+</body>
+</html>
