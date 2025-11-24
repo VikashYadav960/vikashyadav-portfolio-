@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
   <style>
 
 * {
@@ -14,20 +17,18 @@
 }
 
 :root {
- 
-
-  --bg-page: var(--sencondclr);
-  --bg-surface: var(--baceclr);
+  --bg-page: #e0e5ee;
+  --bg-surface: #eee7e7;
   --muted: #555;
-  --accent: var(--brandclr);
-  --cta-bg: var(--lgclr);
+  --accent: #c48e19;
+  --cta-bg: #d38c3b;
   --overlay: rgba(0,0,0,0.5);
-  }
-
+  --textclr: #311010;
+}
 
 body {
   font-family: "Arial", sans-serif;
-  background-color: #f0f2f5;
+  background-color: var(--bg-page);
   color: var(--textclr);
 }
 
@@ -36,25 +37,25 @@ a {
   color: inherit;
 }
 
-/* Navbar */
+/* ---------------- Navbar ---------------- */
 nav.navbar {
+  width: 100%;
+  background: #d8cfcf;
+  padding: 15px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: var(--baceclr);
-  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
   position: fixed;
-  position: sticky;
-  width: 100%;
   top: 0;
-  z-index: 10;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
 .logo {
   font-size: 1.6rem;
   font-weight: bold;
-  color: var(--lgclr);
+     color: #333;
 }
 
 .navlist {
@@ -66,14 +67,13 @@ nav.navbar {
 .navlist li {
   cursor: pointer;
   font-size: 18px;
-  transition: 0.3s;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  transition: 0.3  ease;
-
+  transition: 0.3s ease;
 }
 
 .navlist li:hover {
   background-color: #c48e19;
+
   transform: scale(1.1);
 }
 
@@ -83,17 +83,12 @@ nav.navbar {
   gap: 10px;
 }
 
-.btn i {
-  display: none;
-}
-
 .btn .actionbtn {
   padding: 8px 8px;
   border: none;
   border-radius: 6px;
-  background-color: var(--brandclr);
-  color: white;
   background-color: rgb(31, 133, 73);
+  color: white;
   cursor: pointer;
   transition: 0.3s;
 }
@@ -103,7 +98,7 @@ nav.navbar {
   transform: scale(1.1);
 }
 
-/* Sidebar */
+/* ---------------- Sidebar ---------------- */
 .side-navbar {
   position: fixed;
   top: 0;
@@ -128,6 +123,14 @@ nav.navbar {
   font-size: 1.2rem;
 }
 
+.side-navbar ul li a {
+  color: white;
+}
+
+.side-navbar ul li a:hover {
+  color: #e2af21;
+}
+
 .side-navbar ul li button {
   width: 100%;
   padding: 8px;
@@ -138,11 +141,13 @@ nav.navbar {
 }
 
 .close-btn {
-  font-size: 1.5rem;
+  font-size: 2rem;
   position: absolute;
-  top: 15px;
-  right: 20px;
+  top: 10px;
+  right: 15px;
+  color: white;
   cursor: pointer;
+  z-index: 1000;
 }
 
 .hamburger {
@@ -152,7 +157,7 @@ nav.navbar {
   color: var(--textclr);
 }
 
-/* Landing Page */
+/* ---------------- Landing Page ---------------- */
 .landingpage {
   position: relative;
   width: 100%;
@@ -161,21 +166,12 @@ nav.navbar {
   align-items: center;
   justify-content: center;
   padding: 20px;
-  background: url("https://images.unsplash.com/photo-1555066931-4365d14bab8c") no-repeat center center;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://images.unsplash.com/photo-1555066931-4365d14bab8c") no-repeat center center;
   background-size: cover;
   background-attachment: fixed;
-  background-color: #000;
-  color: #fff;
-}
 
-.landingpage .overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 1;
+  color: #fff;
+  text-align: center;
 }
 
 .landing-content {
@@ -189,40 +185,18 @@ nav.navbar {
   animation: fadeIn 2s ease;
 }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
+/* Text Section */
 .text-section {
   max-width: 600px;
   font-size: 1.1rem;
   animation: slideIn 1.5s ease forwards;
-}
 
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateX(-50px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
 }
 
 .text-section h1 {
-  font-size: 2.5rem;
+ font-size: 2.5rem;
+ text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
   margin-bottom: 20px;
-  line-height: 1.3;
 }
 
 .text-section .highlight {
@@ -230,26 +204,31 @@ nav.navbar {
 }
 
 .text-section p {
-  font-size: 1.1rem;
-  margin-bottom: 20px;
+   font-size: 1.2rem;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
 }
 
+/* CTA Button */
 .cta-button {
-  padding: 10px 20px;
-  border: none;
-  background-color: #885d19;
+   padding: 10px 20px;
+   margin-bottom: 20px;
+  background-color: #c48e19;
   color: #fff;
+  border: none;
   border-radius: 20px;
   cursor: pointer;
   font-size: 1rem;
-  margin-bottom: 15px;
   transition: 0.3s;
 }
 
 .cta-button:hover {
-  background-color: #e67e22;
+ background-color: #e67e22;
+ font-weight: bold;
+ color: #222;
 }
 
+/* Skills */
 .skills span {
   display: inline-block;
   background-color: #34495e;
@@ -265,6 +244,7 @@ nav.navbar {
   background-color: #e67e22;
 }
 
+/* Profile Image */
 .image-section .profile {
   width: 300px;
   height: 300px;
@@ -278,6 +258,7 @@ nav.navbar {
   transform: scale(1.1);
 }
 
+/* ---------------- About Section ---------------- */
 .about-section {
   display: flex;
   align-items: center;
@@ -293,7 +274,6 @@ nav.navbar {
   animation: fadeIn 1.5s ease-in-out;
 }
 
-/* --- Text Content --- */
 .about-content {
   flex: 1 1 500px;
   min-width: 280px;
@@ -309,7 +289,7 @@ nav.navbar {
   text-decoration-color: #c48e19;
   text-decoration-thickness: 3px;
   text-underline-offset: 15px;
-  text-decoration-style: solid
+  text-decoration-style: solid;
 }
 
 .about-content p {
@@ -333,43 +313,11 @@ nav.navbar {
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
 }
 
-/* --- Fade Animation --- */
-@keyframes fadeIn {
-  0% {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* --- Responsive Design --- */
-@media (max-width: 900px) {
-  .about-section {
-    flex-direction: column-reverse;
-    text-align: center;
-  }
-
-  .about-content h2::after {
-    left: 50%;
-    transform: translateX(-50%);
-  }
-
-  .about-content p {
-    text-align: center;
-  }
-}
-
-/* Cards Section */
+/* ---------------- Cards Section ---------------- */
 .card-section {
   padding: 80px 20px;
   text-align: center;
-  background: linear-gradient( #e7dbdc, #ebedee);
-  flex: 0 0 23%;
- 
+  background: linear-gradient(#eeebeb, #ebedee);
 }
 
 .card-section h2 {
@@ -383,23 +331,10 @@ nav.navbar {
   flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
-  animation: fadeIn 2s ease;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(2);
-  }
 }
 
 .card {
-  background-color: var(--baceclr);
+  background-color: var(--bg-surface);
   width: 280px;
   padding: 20px;
   border-radius: 12px;
@@ -423,13 +358,12 @@ nav.navbar {
   color: #555;
 }
 
-/* Cards Section 2 */
+/* ---------------- Modern Cards ---------------- */
 #cards {
   padding: 70px 20px;
- 
   text-align: center;
   background: #f4f0ec;
-  margin: 50px;
+  gap: 20px;
 }
 
 #cards h2 {
@@ -437,16 +371,12 @@ nav.navbar {
   color: #b36b0f;
   margin-bottom: 80px;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  position: relative;
- display: inline-block;
- text-decoration: underline;
- text-decoration-thickness: 3px;
+  display: inline-block;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
   text-underline-offset: 15px;
   text-decoration-style: solid;
-
 }
-
-
 
 .modern-cards {
   display: grid;
@@ -456,7 +386,7 @@ nav.navbar {
 }
 
 .modern-card {
-  background: linear-gradient(145deg, #ffffff, #f0e6e0);
+  background: linear-gradient(145deg, #fcfafa, #fdfcfa);
   padding: 25px;
   border-radius: 18px;
   text-align: center;
@@ -499,10 +429,9 @@ nav.navbar {
   filter: brightness(1.1);
 }
 
-
-/* JSON Cards Section */
+/* ---------------- Shopping Products ---------------- */
 #shopping-products {
-  padding:  70px;
+  padding: 70px;
   background-color: #eee7e7;
   display: flex;
   text-align: center;
@@ -523,7 +452,6 @@ nav.navbar {
   gap: 30px;
   width: 80%;
   align-items: center;
-  /* margin: 0 auto; */
 }
 
 #product-container .card {
@@ -539,7 +467,6 @@ nav.navbar {
 #product-container .card:hover {
   transform: translateY(-8px) scale(1.05);
   box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
-  ;
 }
 
 #product-container .card img {
@@ -571,114 +498,106 @@ nav.navbar {
   transform: scale(1.1);
 }
 
-
-/* projects section */
-
-     
+/* ---------------- Projects Section ---------------- */
 .projects {
-    padding: 40px 20px;
-    text-align: center;
-  }
+  padding: 40px 20px;
+  text-align: center;
+}
 
-  .projects h1 {
-    font-size: 3rem;
-    margin-bottom: 70px;
-    font-family:  Verdana, Geneva, Tahoma, sans-serif;
-    color: #333;
-  }
+.projects h1 {
+  font-size: 3rem;
+  margin-bottom: 70px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #333;
+}
 
-  .project-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 50px;
-    max-width: 1200px;
-    margin: auto;
-  }
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
 
-  .project-card {
-    background: #d1c8c8;
-    padding: 15px;
-    border-radius: 12px;
-    border: 1px solid #beb6b6;
-    transition: 0.3s ease;
-    cursor: pointer;
+.project-card {
+  background: #d1c8c8;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #beb6b6;
+  transition: 0.3s ease;
+  cursor: pointer;
+  text-align: left;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.project-card h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* ---------------- Hobbies Section ---------------- */
+.hobbies {
+  margin: 20px;
+  padding: 60px;
+  text-align: center;
+ 
   
-    text-align: left;
-  }
+}
 
-  .project-card img {
-    width: 100%;
-    border-radius: 10px;
-    margin-bottom: 10px;
-  }
+.hobbies h2 {
+  padding: 40px;
+  margin: 20px;
+  font-size: 2.6rem;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 15px;
+  color: #333;
+}
 
-  .project-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
-  }
+.hobby-box {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 50px;
+  max-width: 900px;
+  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
 
-  .project-card h2 {
-    font-size: 25px;
-    margin-bottom: 8px;
-    font-family: Arial, Helvetica, sans-serif;
-  }
+.hobby {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  transition: 0.3s;
+  cursor: pointer;
+  font-size: 17PX;
+    font-weight: bold;
+}
 
-  .project-card p {
-    font-size: 14px;
-    color: #444;
-  }
+.hobby:hover {
+  background: rgb(61, 55, 55);
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
 
-  /* hobies section */
-
-
-
-
-  .hobbies {
-    margin: 70px;
-    padding: 40px;
-    text-align: center;
-  }
-
-  .hobbies h2 {
-
-    padding: 40px;
-    margin: 20px;
-    font-size: 2.6rem;
-    font-family: Arial, Helvetica, sans-serif;
-    margin-bottom: 15px;
-   color: #333;
-  }
-
-  .hobby-box {
-    list-style: none;          
-    padding: 0;
-    display: grid;            
-    gap: 30px;                 
-    max-width: 900px;
-    margin: auto;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  }
-
-  .hobby {
-    padding: 12px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    background: #fff;
-    transition: 0.3s;
-    cursor: pointer;
-    font-size: 17px;
-  }
-
-  .hobby:hover {
-    background: rgb(61, 55, 55);
-    color: white;
-    transform: translateY(-4px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-  }
-
-
-
-/* Contact Form */
+/* ---------------- Contact Form ---------------- */
 .contact-form {
   padding: 50px 20px;
   background-color: #eaeaea;
@@ -722,12 +641,7 @@ nav.navbar {
   background-color: #217dbb;
 }
 
-
-
-
-
-
-/* Footer */
+/* ---------------- Footer ---------------- */
 .site-footer {
   background-color: #333;
   color: white;
@@ -762,7 +676,61 @@ nav.navbar {
   transform: scale(1.2);
 }
 
-/* Responsive */
+/* ---------------- Animations ---------------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 900px) {
+  .landing-content,
+  .about-section {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .about-content p {
+    text-align: center;
+  }
+
+  .text-section {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  .text-section h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .text-section p {
+    font-size: 1rem;
+  }
+
+  .about-section {
+    gap: 5px;
+  }
+}
+
 @media (max-width: 768px) {
   .landing-content {
     flex-direction: column-reverse;
@@ -780,92 +748,56 @@ nav.navbar {
   }
 }
 
-@media (max-width: 900px) {
-  .landing-content {
-    flex-direction: column-reverse;
-    text-align: center;
-    gap: 0px;
-  }
-
-  .about-section {
-    gap: 5px;
-  }
-
-  .text-section {
-    max-width: 100%;
-    padding: 0 10px;
-  }
-
-  .image-section .profile {
-    width: 200px;
-    height: 200px;
-    margin-bottom: 10px;
-  }
-
-  .text-section h1 {
-    font-size: 1.8rem;
-    line-height: 1.3;
-  }
-
-  .text-section p {
-    font-size: 1rem;
-  }
-}
-
-@media (max-width: 444px) {
-  .hobby-box {
-    grid-template-columns: 1fr;   
-    gap: 15px;                   
-  }
-
-  .hobbies {
-    margin: 20px;                 
-    padding: 20px;
-  }
-
-  .hobbies h2 {
-    font-size: 2rem;              
-    padding: 20px;
-    margin: 10px;
-  }
-
-  .hobby {
-    font-size: 16px;             
-    padding: 10px;
-  }
-}
-@media (max-width: 494px) {
-
-   #shopping-products {
-    padding: 30px;   
-  }
-
-  #product-container {
-    width: 100%;     
-    gap: 20px;      
-
- 
-}
-}
 @media (max-width: 700px) {
-  .navlist {
+  .navlist,.btn {
     display: none;
   }
 
-  .btn {
-    display: none;
-  }
-
+   
   .hamburger {
     display: block;
   }
 }
 
-  </style>
+@media (max-width: 494px) {
+  #shopping-products {
+    padding: 30px;
+  }
+
+  #product-container {
+    width: 100%;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 444px) {
+  .hobby-box  {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .hobbies,.modern-card {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .hobbies h2 {
+    font-size: 2rem;
+    padding: 20px;
+    margin: 10px;
+  }
+
+  .hobby {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+
+ </style>
 </head>
 <body>
-  
-<!-- Navbar -->
+    <!-- Navbar -->
     <nav class="navbar">
       <div class="logo">Vikash Yadav</div>
       <ul class="navlist">
@@ -877,7 +809,7 @@ nav.navbar {
       <div class="btn">
         <button class="actionbtn">Login</button>
         <button class="actionbtn">Signup</button>
-        <i id="bar" class="fa-solid fa-bars" onclick="openSidebar()"></i>
+      
       </div>
 
       <div class="hamburger" onclick="openSidebar()">&#9776;</div>
@@ -885,17 +817,19 @@ nav.navbar {
 </nav>
    
 
-    <div class="side-navbar" id="sideNavbar">
-      <i class="fa-solid fa-x" onclick="closeSidebar()"></i>
-      <ul>
-        <li>Home</li>
-        <li>About</li>
-        <li>Services</li>
-        <li>Contact</li>
-        <li><button>Login</button></li>
-        <li><button>Signup</button></li>
-      </ul>
-    </div>
+   <div class="side-navbar" id="sideNavbar">
+  <i class="fa-solid fa-xmark close-btn" onclick="closeSidebar()"></i>
+
+<ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#cards">Services</a></li>
+  <li><a href="#contact">Contact</a></li>
+
+  <li><button>Login</button></li>
+  <li><button>Signup</button></li>
+</ul>
+</div>
 
     <!-- Landing Page -->
     <section class="landingpage" id="home">
@@ -919,7 +853,7 @@ nav.navbar {
         <div class="image-section">
           <img
             class="profile"
-            src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_640.jpg"
+            src="https://i.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif"
             alt="Vikash Yadav"
           />
         </div>
@@ -1063,6 +997,7 @@ nav.navbar {
      
    </section>
 
+
    <!-- hobbies section -->
 
   <section class="hobbies">
@@ -1109,14 +1044,32 @@ nav.navbar {
         document.getElementById("sideNavbar").style.left = "0";
       }
       function closeSidebar() {
-        document.getElementById("sideNavbar").style.left = "-250px";
+        document.getElementById("sideNavbar").style.left = "-260px";
       }
+    
+    
     </script>
+   
 
     <script src="fetch.js"></script>
+    
+<script>
+  function openSidebar() {
+    document.getElementById("sideNavbar").style.left = "0";
+  }
+
+  function closeSidebar() {
+    document.getElementById("sideNavbar").style.left = "-250px";
+  }
+
+  //  Sidebar link click → sidebar close
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("#sideNavbar a").forEach(link => {
+      link.addEventListener("click", () => {
+        closeSidebar();
+      });
+    });
+  });
+</script>
   </body>
-</html>
-
-
-</body>
 </html>
